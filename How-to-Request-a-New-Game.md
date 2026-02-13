@@ -1,8 +1,8 @@
 
     
 <br>
-    
-If you would like to add a new game to the project:
+
+### ⚠️ Rules
 
 1. Create a new **GitHub Issue**
 5. One game per issue.
@@ -10,7 +10,7 @@ If you would like to add a new game to the project:
 3. Include the completed JSON structure below inside the Issue description.
 4. Make sure your JSON is valid.
 
-⚠️ Submissions without the correct label or JSON format may be ignored.
+Submissions without the correct label or JSON format may be ignored.
 
 <br />
 
