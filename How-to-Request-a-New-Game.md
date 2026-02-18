@@ -61,11 +61,6 @@ Multiplayer Example (Two Controllers)
 ### 📖 Field Explanation
 
 - `Game Title` Name of the game.
-- `header` URL to the game's main image.
-- `desc` Short description of the game.
-- `type` Game genre (Platformer, Shooter, Puzzle, etc.).
-- `port` Joystick port used: `1` or `2`.
-- `players` Must be either `1` or `2`.
 - `inputs` Control mapping configuration for the game.
 
 <br />
