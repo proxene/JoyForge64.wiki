@@ -76,9 +76,8 @@ Multiplayer Example (Two Controllers)
 | JFR   | Fire Right       |
 | TL    | Top Left         |
 | TR    | Top Right        |
-| Y     | Bottom Button 1  |
-| X     | Bottom Button 2  |
-| A     | Bottom Button 3  |
-| B     | Bottom Button 4  |
+| A     | Bottom Button 1  |
+| B     | Bottom Button 2  |
+| C     | Bottom Button 3  |
 
 <br />
