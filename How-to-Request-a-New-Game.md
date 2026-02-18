@@ -21,11 +21,6 @@ Copy, complete, and paste the following JSON into your Issue:
 ```json
 {
     "Game Title": {
-        "header": "Picture URL",
-        "desc": "Game Description",
-        "type": "Game Genre",
-        "port": "2",
-        "players": "1",
         "inputs": {
             "player-1": {
                 "input-1": ["Move Up", "W", "JU"],
@@ -44,11 +39,6 @@ Multiplayer Example (Two Controllers)
 ```json
 {
     "Example Multiplayer Game": {
-        "header": "Picture URL",
-        "desc": "Game description here.",
-        "type": "Arcade",
-        "port": "2",
-        "players": "2",
         "inputs": {
             "player-1": {
                 "input-1": ["Move Up", "W", "JU"],
